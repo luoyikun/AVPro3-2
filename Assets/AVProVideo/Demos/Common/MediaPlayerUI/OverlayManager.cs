@@ -59,11 +59,13 @@ namespace RenderHeads.Media.AVProVideo.Demos.UI
 
 		public void Reset()
 		{
-			_stalledImage.enabled = false;
+            Debug.Log("转圈关闭");
+            _stalledImage.enabled = false;
 		}
 
 		public void TriggerStalled()
 		{
+			Debug.Log("转圈开启");
 			_stalledImage.enabled = true;
 		}
 
